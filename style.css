@@ -1,0 +1,22 @@
+.deuxnombres {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 40px;        
+    font-size: 40px;   
+}
+
+.nombre1, .nombre2 {
+    color: orange;
+}
+.accueil {
+    font-size: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    color: green;    
+}
+
+.message{
+color: red;
+}
